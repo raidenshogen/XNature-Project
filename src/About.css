@@ -1,0 +1,61 @@
+*{
+    padding: 0;
+    margin: 0;
+box-sizing: border-box;
+}
+
+.Abtitle{
+    margin-top: 1vh;
+    box-shadow: 1rem;
+    background-color: rgba(157, 118, 68, 0.739);
+
+}
+.card {
+    margin-top: 2vh;
+    border: 1px solid rgba(255, 255, 255, 0.807);
+    text-align: center;
+    box-shadow: 5px 5px 5px rgba(205, 196, 196, 0.302);
+    width: 18rem;
+    border-radius: 10px;
+    padding: 12px 12px;
+    margin-left: 12px;
+    margin-bottom: 1rem;
+    background-image: url('https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fhdqwalls.com%2Fwallpapers%2Fcloud-landscape-milky-way-nature-night-panorama-sky-starry-sky-stars-17.jpg&f=1&nofb=1&ipt=b8de505d06db1c77a754ca1a907063fb621fe6fed353eb062c32fe3b803ace27&ipo=images');
+    
+}
+.card .svg{
+ width: 2rem;
+ display: flex;
+ align-items: flex-start;
+ padding-bottom: 1rem;
+
+}
+.card p{
+    margin-top: 0.5rem;
+    margin-bottom: 2rem;
+
+}
+.cards{
+    margin-top: 3rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+   gap: 4rem;
+   margin-bottom:45vh ;
+}
+.card:hover{
+    transform: scale(1.1);
+    background-color: rgba(0, 0, 0, 0.05);
+    transition: 0.3s linear;
+    cursor:pointer;
+    border-color:rgb(33, 225, 148);
+
+}
+
+
+
+
+
+
+
+

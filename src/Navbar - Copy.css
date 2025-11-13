@@ -1,0 +1,60 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav {
+   background-color: rgba(157, 118, 68, 0.739);
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+
+}
+
+nav ul {
+    list-style: none; /* Remove bullet points */
+    display: flex; /* Display list items in a row */
+    gap: 20px; /* Add some space between list items */
+}
+
+nav ul li {
+    display: flex; /* Ensure list items are inline */
+    align-items: center; 
+    /* Vertically center content within list items */
+}
+nav li a{
+    color: white; /* Change text color to white */
+    text-decoration: none;
+    
+     /* Remove underline */
+}
+
+nav li a:hover{
+    color: #e9d5c1;
+    cursor: pointer; /* Change text color to orange on hover */
+}
+
+
+
+.logo{
+    
+    height:52px;
+    width: 7vh; /* Add some space to the right of logo */
+}
+nav div{
+    display: flex; /* Ensure content within dropdown menu is inline */
+    align-items: center;
+    gap: 14px;
+    /* Vertically center content within dropdown menu */
+}
+.contact{
+    background-color: rgb(162, 130, 27);
+    border-radius: 2rem;
+    padding: 10px 20px;
+}
+.contact a{
+    color: black;
+}
